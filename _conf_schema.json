@@ -1,0 +1,31 @@
+{
+  "page_size_portfolio": {
+    "description": "统计持仓 每次分析的消息条数",
+    "type": "int",
+    "hint": "数值越大分析越全面但耗时越长",
+    "default": 2000
+  },
+  "page_size_hotness": {
+    "description": "股票热度 每次分析的消息条数",
+    "type": "int",
+    "hint": "数值越大分析越全面但耗时越长",
+    "default": 2000
+  },
+  "page_size_trade": {
+    "description": "操作统计 每次分析的消息条数",
+    "type": "int",
+    "hint": "数值越大分析越全面但耗时越长",
+    "default": 2000
+  },
+  "top_n": {
+    "description": "股票热度排行显示数量",
+    "type": "int",
+    "hint": "按热度从高到低显示前N支股票",
+    "default": 5,
+    "slider": {
+      "min": 1,
+      "max": 20,
+      "step": 1
+    }
+  }
+}

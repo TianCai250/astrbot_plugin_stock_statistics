@@ -1,0 +1,10 @@
+name: astrbot_plugin_stock_stats
+display_name: 股票统计
+desc: 根据群聊记录分析群员持仓、股票热度排行、股票操作记录
+help: |
+  /统计持仓 - 分析群员持仓股票
+  /股票热度 - 热度最高的前5支股票
+  /操作统计 - 群员的买入卖出等操作记录
+version: v1.0.0
+author: luan
+repo: ''
